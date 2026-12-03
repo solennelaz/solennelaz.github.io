@@ -107,7 +107,7 @@
 .P .dwrap{padding:8px 6% 24px}
 .P section{padding:36px 6%;border-top:1px solid var(--rule)}
 .P h2{font-size:2rem;line-height:1.1;margin-bottom:12px}
-.P .pwhy p:not(.draftlabel){font-family:var(--disp);font-size:1.35rem;line-height:1.45;max-width:42rem}
+.P .pwhy p:not(.draftlabel){max-width:42rem}
 .P .draftlabel{display:inline-block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--on-accent);background:var(--accent);padding:2px 8px;border-radius:2px;margin-bottom:12px}
 .P .flow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
 .P .flow>i{align-self:center;font-style:normal;color:var(--accent);font-size:1.4rem}
