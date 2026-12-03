@@ -220,3 +220,4 @@ body{margin:0;background:var(--bg);color:var(--ink)}
 .site-foot{border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @container (max-width:720px){.B .mast{flex-wrap:wrap;gap:4px}.B .mnav{gap:16px}.B .mnav a{font-size:.78rem}.B .intro,.B .art,.B .art.rev{grid-template-columns:1fr;gap:24px}.B .art.rev .text{order:0}.B .intro{padding-top:36px}.B .art{padding:40px 6%}.pv .numbers{font-size:.8rem}}
 .pv .signup .done{font-family:var(--disp);font-size:1.15rem;line-height:1.3}
+.pv .more + .signup{margin-top:28px}
