@@ -151,6 +151,10 @@
 .pv .gwd .gsn{font-size:11.5px;font-weight:600;line-height:1.25}
 .pv .gwd .ge{font-size:10px;font-style:italic;opacity:.7;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @container (max-width:720px){.pv .gst .gn{font-size:36px}.pv .gst .gu{top:48px}.pv .gst .gr{width:38px;height:38px}.pv .gwd .gx{font-size:23px}.pv .gst .gm{font-size:11.5px}}
+.pv .widgets .wg{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.pv .gst .td{transition:stroke-opacity .5s .15s,stroke-width .5s .15s}
+@media (hover:hover){.pv .wgs:hover .wg:nth-child(1){transform:rotate(-6deg) translate(-10px,-8px);box-shadow:0 22px 40px rgba(0,0,0,.45)}.pv .wgs:hover .wg:nth-child(2){transform:rotate(6deg) translate(10px,-8px);box-shadow:0 22px 40px rgba(0,0,0,.45)}.pv .wgs:hover .gst .td{stroke-opacity:1;stroke-width:6}}
+@media (prefers-reduced-motion:reduce){.pv .widgets .wg,.pv .gst .td{transition:none}}
 
 html{background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink)}
